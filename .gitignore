@@ -1,0 +1,46 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+
+# Unity cache
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+*.apk
+*.aab
+*.unitypackage
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+*.userprefs
+*.suo
+*.user
+*.unityproj
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large third-party Asset Store files (license restrictions + size)
+Assets/Real Stars Skybox/StarSkybox04/CubemapStars.cubemap
+Assets/Real Stars Skybox/StarSkybox04/CubemapStars.cubemap.meta
+Assets/Real Stars Skybox/StarSkybox04Named/CubemapStarsNamed.cubemap
+Assets/Real Stars Skybox/StarSkybox04Named/CubemapStarsNamed.cubemap.meta
+Assets/Real Stars Skybox/StarSkybox04NamedConstell/CubemapStarsNamedConstellations.cubemap
+Assets/Real Stars Skybox/StarSkybox04NamedConstell/CubemapStarsNamedConstellations.cubemap.meta
+Assets/NPC/Guard/Ch15_nonPBR@Talking.fbx
+Assets/NPC/Guard/Ch15_nonPBR@Talking.fbx.meta

@@ -1,0 +1,17 @@
+# Unity binary files — no line-ending conversion
+*.unity binary
+*.prefab binary
+*.asset binary
+*.meta text eol=lf
+*.cs text eol=lf
+*.shader text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.cubemap binary
+*.mat binary
